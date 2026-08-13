@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>هلیا فاخری | طراحی سایت و سئو | Helia Studio</title>
+    
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/rastikerdar/sahel-font@v3.4.0/dist/font-face.css" as="style">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/sahel-font@v3.4.0/dist/font-face.css">
+    
+    <meta name="description" content="هلیا فاخری، متخصص طراحی سایت و سئو در Helia Studio. ارائه خدمات حرفه‌ای طراحی وب‌سایت، سئو و توسعه فرانت‌اند برای رشد کسب‌وکار شما.">
+    <meta name="keywords" content="هلیا فاخری, Helia Studio, طراحی سایت, سئو, برنامه‌نویس فرانت, طراحی وب‌سایت, متخصص سئو, وردپرس, React">
+    <meta name="author" content="هلیا فاخری">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#ffffff">
+    
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:title" content="هلیا فاخری | طراحی سایت و سئو | Helia Studio">
+    <meta property="og:description" content="هلیا فاخری، متخصص طراحی سایت و سئو در Helia Studio. ارائه خدمات حرفه‌ای طراحی وب‌سایت، سئو و توسعه فرانت‌اند.">
+    <meta property="og:site_name" content="Helia Studio - هلیا فاخری">
+    <meta property="profile:first_name" content="هلیا">
+    <meta property="profile:last_name" content="فاخری">
+    
+    <link rel="canonical" href="https://heliastudio.ir/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fdf2f8'/%3E%3Cpath d='M32 8 58 56H6Z' fill='%23ec4899' opacity='0.9'/%3E%3Cpath d='M32 18 48 50H16Z' fill='%23f9a8d4'/%3E%3C/svg%3E">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://heliastudio.ir/#person",
+          "name": "هلیا فاخری",
+          "alternateName": ["Helia Fakheri", "هلیا فاخری متخصص سئو"],
+          "jobTitle": "متخصص طراحی سایت و سئو",
+          "description": "هلیا فاخری توسعه‌دهنده وب، متخصص سئو و برنامه‌نویس فرانت‌اند، موسس Helia Studio.",
+          "knowsAbout": ["طراحی سایت", "سئو و بهینه‌سازی موتورهای جستجو", "برنامه‌نویسی فرانت‌اند", "توسعه وردپرس", "React"],
+          "worksFor": { "@type": "ProfessionalService", "name": "Helia Studio", "url": "https://heliastudio.ir/" }
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://heliastudio.ir/#service",
+          "name": "Helia Studio | هلیا فاخری",
+          "url": "https://heliastudio.ir/",
+          "founder": { "@type": "Person", "name": "هلیا فاخری" },
+          "description": "خدمات جامع طراحی سایت وردپرس، توسعه سیستم‌های اختصاصی فرانت و خدمات سئو برای افزایش ورودی گوگل.",
+          "areaServed": "IR",
+          "serviceType": ["طراحی سایت", "خدمات سئو", "برنامه‌نویسی فرانت‌اند", "توسعه وب اپلیکیشن"]
+        }
+      ]
+    }
+    </script>
+
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
+
+    <style>
+        /* --- LIGHT PINK MINIMAL THEME --- */
+        :root {
+            --bg-primary: #ffffff;
+            --bg-secondary: #fdf2f8;
+            --bg-tertiary: #fce7f3;
+            --text-primary: #1f2937;
+            --text-secondary: #64748b;
+            --glass-bg: rgba(255, 255, 255, 0.65);
+            --glass-border: rgba(236, 72, 153, 0.15);
+            --glass-highlight: rgba(236, 72, 153, 0.25);
+            --blur: blur(20px);
+            --accent-pink: #ec4899;
+            --accent-rose: #f43f5e;
+            --accent-soft: #f9a8d4;
+            --accent-yellow: #fbbf24;
+            --accent-blue: #60a5fa;
+            --accent-green: #10b981;
+            --accent-purple: #d946ef;
+            --container: 1280px;
+            --radius: 20px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; direction: rtl; }
+        body {
+            font-family: 'Sahel', 'Sahel-FD', Tahoma, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+            transition: background 0.3s ease, color 0.3s ease;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .ambient-orb {
+            position: fixed; border-radius: 50%; filter: blur(120px); z-index: -1; opacity: 0.5; pointer-events: none;
+        }
+        .orb-1 { top: -10%; right: -5%; width: 600px; height: 600px; background: #fbcfe8; }
+        .orb-2 { bottom: 10%; left: -10%; width: 700px; height: 700px; background: #f9a8d4; opacity: 0.3; }
+        .orb-3 { top: 40%; right: 20%; width: 400px; height: 400px; background: #fef3c7; opacity: 0.4; }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--blur);
+            -webkit-backdrop-filter: var(--blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            isolation: isolate; 
+            box-shadow: 0 4px 6px -1px rgba(236, 72, 153, 0.05), 0 2px 4px -1px rgba(236, 72, 153, 0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            will-change: transform;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px -8px rgba(236, 72, 153, 0.15);
+            border-color: var(--glass-highlight);
+        }
+
+        .ico { width: 20px; height: 20px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+        .ico-sm { width: 18px; height: 18px; }
+
+        /* --- Popup --- */
+        .popup-overlay {
+            position: fixed; inset: 0; background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(12px);
+            z-index: 100005; display: flex; align-items: center; justify-content: center; padding: 1.5rem; animation: fadeIn 0.4s ease;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .popup-content {
+            background: #ffffff; border: 1px solid var(--glass-border);
+            box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.25); padding: 2rem 1.5rem;
+            max-width: 480px; width: 100%; text-align: center; position: relative;
+            border-radius: var(--radius); animation: popIn 0.5s cubic-bezier(0.2, 0.9, 0.2, 1) both;
+        }
+        @keyframes popIn { from { opacity: 0; transform: scale(0.95) translateY(20px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+        .popup-close {
+            position: absolute; top: 12px; left: 12px; width: 32px; height: 32px;
+            background: rgba(244, 63, 94, 0.1); color: var(--accent-rose); border: 1px solid rgba(244, 63, 94, 0.2);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; transition: all 0.2s;
+        }
+        .popup-close:hover { background: var(--accent-rose); color: #fff; transform: rotate(90deg); }
+        .popup-icon { font-size: 2.5rem; margin-bottom: 0.8rem; display: inline-block; animation: softFloatSimple 3s ease-in-out infinite; }
+        .popup-title { font-size: 1.4rem; font-weight: 900; margin-bottom: 0.8rem; color: var(--text-primary); }
+        .popup-text { font-size: 1rem; font-weight: 600; line-height: 1.7; margin-bottom: 1.5rem; color: var(--text-secondary); }
+        .popup-text strong { color: var(--accent-pink); }
+        .popup-btn {
+            width: 100%; justify-content: center; font-size: 1rem; padding: 0.9rem 1.2rem;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            color: #fff; border: none; border-radius: 12px;
+            font-weight: 800; cursor: pointer; transition: all 0.2s; text-decoration: none; display: inline-flex;
+            box-shadow: 0 4px 15px -3px rgba(236, 72, 153, 0.4);
+        }
+        .popup-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px -5px rgba(236, 72, 153, 0.5); }
+
+        /* --- Hero Section --- */
+        #hero { position: relative; padding: 8rem 2rem 5rem; overflow: hidden; }
+        .hero-inner {
+            max-width: var(--container); margin: 0 auto;
+            display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center;
+        }
+        .hero-brand {
+            display: block;
+            font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 900;
+            background: linear-gradient(135deg, var(--accent-pink) 0%, var(--accent-rose) 100%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem; letter-spacing: -2px; line-height: 1.1;
+        }
+        .hero-name {
+            display: block;
+            font-size: 1.8rem; font-weight: 800;
+            color: var(--accent-rose); margin-bottom: 1.2rem;
+        }
+        .hero-eyebrow {
+            display: flex;
+            width: fit-content;
+            align-items: flex-start; gap: 0.75rem;
+            background: var(--glass-bg); border: 1px solid var(--glass-border);
+            padding: 0.85rem 1.3rem; border-radius: 16px;
+            font-weight: 700; font-size: 1rem; color: var(--text-primary);
+            margin-bottom: 1.8rem; backdrop-filter: var(--blur);
+        }
+        .live-dot {
+            width: 10px; height: 10px; background: var(--accent-green);
+            border-radius: 50%; box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+            animation: pulse 2s infinite; flex-shrink: 0; margin-top: 6px;
+        }
+        @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.2); opacity: 0.7; } }
+        
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
+        .hero-badges span {
+            background: var(--glass-bg); border: 1px solid var(--glass-border);
+            padding: 0.5rem 1rem; border-radius: 12px; font-weight: 700; font-size: 0.95rem;
+            color: var(--text-primary); transition: all 0.2s;
+        }
+        .hero-badges span:hover { background: var(--bg-tertiary); transform: translateY(-2px); border-color: var(--accent-soft); }
+        
+        .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; }
+        .btn {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            font-weight: 800; font-size: 1.05rem; padding: 0.9rem 1.8rem;
+            border-radius: 14px; text-decoration: none; transition: all 0.2s; cursor: pointer;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            color: #fff;
+            box-shadow: 0 4px 15px -3px rgba(236, 72, 153, 0.4);
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 25px -5px rgba(236, 72, 153, 0.5); }
+        .btn-ghost {
+            background: var(--glass-bg); color: var(--text-primary);
+            border: 1px solid var(--glass-border);
+        }
+        .btn-ghost:hover { background: var(--bg-tertiary); transform: translateY(-2px); }
+
+        /* --- NEW HERO VISUAL - MOBILE MOCKUP WITH FLOATING ELEMENTS --- */
+        .hero-visual {
+            position: relative;
+            min-height: 580px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-visual-bg {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(236, 72, 153, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: bgPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes bgPulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .phone-mockup {
+            position: relative;
+            width: 280px;
+            height: 560px;
+            background: linear-gradient(145deg, #ffffff 0%, #fdf2f8 100%);
+            border-radius: 40px;
+            padding: 12px;
+            box-shadow: 
+                0 50px 100px -20px rgba(236, 72, 153, 0.3),
+                0 30px 60px -30px rgba(236, 72, 153, 0.2),
+                inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+            animation: phoneFloat 6s ease-in-out infinite;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            z-index: 2;
+        }
+
+        @keyframes phoneFloat {
+            0%, 100% { transform: translateY(0) rotateY(-8deg) rotateX(5deg); }
+            50% { transform: translateY(-20px) rotateY(-8deg) rotateX(5deg); }
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+            border-radius: 30px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 28px;
+            background: #1f2937;
+            border-radius: 0 0 20px 20px;
+            z-index: 3;
+        }
+
+        .phone-ui-content {
+            padding: 40px 20px 20px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .ui-header-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+        }
+
+        .ui-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple));
+        }
+
+        .ui-icon-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        .ui-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        .ui-card {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(236, 72, 153, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .ui-card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .ui-card-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+        }
+
+        .ui-card-title {
+            flex: 1;
+            height: 12px;
+            background: rgba(31, 41, 55, 0.15);
+            border-radius: 6px;
+        }
+
+        .ui-card-body {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .ui-line {
+            height: 8px;
+            background: rgba(31, 41, 55, 0.08);
+            border-radius: 4px;
+        }
+
+        .ui-line.short { width: 60%; }
+        .ui-line.medium { width: 80%; }
+        .ui-line.long { width: 100%; }
+
+        .ui-button {
+            margin-top: 12px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            border-radius: 10px;
+            opacity: 0.9;
+        }
+
+        .ui-stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .ui-stat-box {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 12px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .ui-stat-value {
+            height: 20px;
+            background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple));
+            border-radius: 6px;
+            opacity: 0.6;
+        }
+
+        .ui-stat-label {
+            height: 6px;
+            background: rgba(31, 41, 55, 0.1);
+            border-radius: 3px;
+            width: 70%;
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .float-heart {
+            animation: floatHeart 8s ease-in-out infinite;
+        }
+
+        .float-star {
+            animation: floatStar 10s ease-in-out infinite;
+        }
+
+        .float-circle {
+            animation: floatCircle 12s ease-in-out infinite;
+        }
+
+        .float-blob {
+            animation: floatBlob 15s ease-in-out infinite;
+        }
+
+        @keyframes floatHeart {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(20px, -30px) rotate(15deg) scale(1.1); }
+            50% { transform: translate(-10px, -50px) rotate(-10deg) scale(0.95); }
+            75% { transform: translate(15px, -20px) rotate(20deg) scale(1.05); }
+        }
+
+        @keyframes floatStar {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 0.8; }
+            33% { transform: translate(-25px, -40px) rotate(120deg) scale(1.2); opacity: 1; }
+            66% { transform: translate(30px, -20px) rotate(240deg) scale(0.9); opacity: 0.6; }
+        }
+
+        @keyframes floatCircle {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(40px, -60px) scale(1.3); }
+        }
+
+        @keyframes floatBlob {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(-30px, -40px) rotate(90deg) scale(1.1); }
+            50% { transform: translate(20px, -80px) rotate(180deg) scale(0.9); }
+            75% { transform: translate(-20px, -40px) rotate(270deg) scale(1.2); }
+        }
+
+        .el-1 { top: 10%; left: 5%; width: 60px; height: 60px; }
+        .el-2 { top: 20%; right: 10%; width: 50px; height: 50px; animation-delay: -2s; }
+        .el-3 { bottom: 25%; left: 8%; width: 45px; height: 45px; animation-delay: -4s; }
+        .el-4 { bottom: 15%; right: 12%; width: 55px; height: 55px; animation-delay: -6s; }
+        .el-5 { top: 45%; left: 2%; width: 40px; height: 40px; animation-delay: -3s; }
+        .el-6 { top: 60%; right: 5%; width: 50px; height: 50px; animation-delay: -5s; }
+
+        /* --- Capabilities Section --- */
+        .capabilities-intro { text-align: center; max-width: 900px; margin: 0 auto 3rem; }
+        .capabilities-intro h3 { font-size: 1.5rem; font-weight: 800; color: var(--accent-pink); margin-bottom: 1rem; }
+        .capabilities-intro-text {
+            font-size: 16.8px;
+            color: var(--text-secondary); 
+            line-height: 1.8; 
+            font-weight: 500;
+        }
+
+        .capabilities-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.25rem; max-width: var(--container); margin: 0 auto;
+        }
+        .cap-item {
+            padding: 1.5rem; display: flex; align-items: center; gap: 1rem;
+            font-weight: 700; font-size: 1.05rem; color: var(--text-primary);
+        }
+        .cap-icon {
+            width: 40px; height: 40px; min-width: 40px; border-radius: 12px;
+            background: rgba(236, 72, 153, 0.1); color: var(--accent-pink);
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        /* --- Sections General --- */
+        .section { padding: 6rem 2rem; position: relative; }
+        .section-title {
+            font-size: 2.5rem; font-weight: 900; text-align: center;
+            margin-bottom: 3.5rem; letter-spacing: -1px; color: var(--text-primary);
+        }
+        .section-title::after {
+            content: ''; display: block; width: 60px; height: 4px;
+            background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple));
+            margin: 1rem auto 0; border-radius: 2px;
+        }
+
+        /* --- Carousel (RTL FIXED) --- */
+        .carousel-desktop-grid { display: grid; gap: 1.5rem; max-width: var(--container); margin: 0 auto; }
+        #design-plans .carousel-desktop-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+        #seo-plans .carousel-desktop-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+        #testimonials .carousel-desktop-grid { grid-template-columns: repeat(3, 1fr); }
+        
+        .carousel-mobile-stage { position: relative; max-width: var(--container); margin: 0 auto; overflow: hidden; padding-bottom: 3rem; }
+        .carousel-track-container { width: 100%; overflow: visible; cursor: grab; padding: 10px 0 20px; }
+        .carousel-track-container:active { cursor: grabbing; }
+        .carousel-track { display: flex; direction: rtl; will-change: transform; }
+        .carousel-slide { min-width: 100%; width: 100%; flex-shrink: 0; padding: 0 12px; direction: rtl; }
+        
+        .carousel-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+        .carousel-btn {
+            display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.6rem 1.2rem;
+            border: 1px solid var(--glass-border); background: var(--glass-bg);
+            color: var(--text-primary); font-weight: 700; border-radius: 12px; cursor: pointer;
+            backdrop-filter: var(--blur); transition: all 0.2s;
+        }
+        .carousel-btn:hover { background: var(--bg-tertiary); }
+        .carousel-counter { font-weight: 700; font-size: 0.9rem; color: var(--text-secondary); }
+        .carousel-dots { display: flex; justify-content: center; gap: 0.6rem; margin-top: 1.5rem; }
+        .carousel-dot {
+            width: 12px; height: 12px; border: none; background: var(--glass-border);
+            border-radius: 50%; cursor: pointer; transition: all 0.2s; padding: 0;
+        }
+        .carousel-dot.active { background: var(--accent-pink); transform: scale(1.3); }
+
+        /* --- Plan Cards --- */
+        .plan-card { padding: 2rem 1.5rem; display: flex; flex-direction: column; height: 100%; position: relative; overflow: hidden; }
+        .plan-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple));
+        }
+        .plan-card--green::before { background: var(--accent-green); }
+        .plan-card--red::before { background: var(--accent-rose); }
+        .plan-card--highlighted { background: rgba(252, 231, 243, 0.6); border-color: rgba(236, 72, 153, 0.3); }
+        
+        .plan-head-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+        .plan-num {
+            width: 44px; height: 44px; min-width: 44px;
+            border: 1px solid var(--glass-border); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; font-size: 1rem; background: var(--glass-bg);
+            color: var(--accent-pink);
+        }
+        .plan-name { font-size: 1.2rem; font-weight: 800; line-height: 1.4; color: var(--text-primary); }
+        .plan-meta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+        .plan-price-box {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.2);
+            padding: 0.4rem 0.8rem; border-radius: 10px; font-weight: 800; font-size: 0.95rem; color: var(--accent-pink);
+        }
+        .plan-time-box {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            background: var(--glass-bg); border: 1px solid var(--glass-border);
+            padding: 0.4rem 0.8rem; border-radius: 10px; font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);
+        }
+        .plan-suitable {
+            font-weight: 600; border: 1px dashed var(--glass-border);
+            background: rgba(252, 231, 243, 0.3); text-align: center;
+            padding: 0.75rem; margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-secondary); border-radius: 12px;
+        }
+        .plan-features { list-style: none; flex-grow: 1; margin-bottom: 1.5rem; }
+        .plan-features li {
+            margin-bottom: 0.7rem; font-weight: 600; font-size: 0.95rem; line-height: 1.6;
+            padding-right: 1.5rem; position: relative; color: var(--text-secondary);
+        }
+        .plan-features li strong { color: var(--text-primary); background: rgba(236, 72, 153, 0.08); padding: 0.1rem 0.4rem; border-radius: 6px; }
+        .plan-features li::before {
+            content: "✓"; position: absolute; right: 0; top: 0;
+            color: var(--accent-pink); font-weight: 900; font-size: 0.9rem;
+        }
+        .plan-revisions {
+            border-top: 1px solid var(--glass-border);
+            margin: 0 -1.5rem -2rem -1.5rem; padding: 1rem 1.5rem;
+            background: rgba(252, 231, 243, 0.5);
+        }
+        .plan-revisions-title {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            background: var(--accent-pink); color: #fff;
+            font-weight: 800; font-size: 0.75rem; padding: 0.2rem 0.6rem;
+            border-radius: 6px; margin-bottom: 0.75rem;
+        }
+        .plan-revisions-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .plan-revisions-chip {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            background: #fff; border: 1px solid var(--glass-border);
+            padding: 0.3rem 0.6rem; font-weight: 700; font-size: 0.75rem;
+            border-radius: 8px; color: var(--text-secondary);
+        }
+
+        /* --- Projects --- */
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; max-width: var(--container); margin: 0 auto; }
+        .project-link {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 1.25rem 1.5rem; text-decoration: none; color: var(--text-primary);
+            font-weight: 700; font-size: 1.05rem;
+        }
+        .project-link:hover { background: var(--bg-tertiary); }
+        .projects-note {
+            max-width: 800px; margin: 2.5rem auto 0; padding: 1.5rem;
+            border: 1px dashed var(--glass-border); background: var(--bg-secondary);
+            text-align: center; font-weight: 600; font-size: 1rem; color: var(--text-secondary); border-radius: var(--radius);
+        }
+
+        /* --- Terms --- */
+        .terms-grid { display: grid; gap: 1.5rem; max-width: var(--container); margin: 0 auto; }
+        .term-item { padding: 1.5rem; height: 100%; }
+        .term-item h4 {
+            font-weight: 800; font-size: 1.2rem; margin-bottom: 1rem;
+            display: inline-block; color: var(--accent-pink);
+            padding: 0.2rem 0.8rem; background: rgba(236, 72, 153, 0.08);
+            border-radius: 8px; border: 1px solid rgba(236, 72, 153, 0.2);
+        }
+        .term-item ul { list-style: none; }
+        .term-item ul li {
+            margin-bottom: 0.6rem; font-weight: 600; font-size: 0.95rem;
+            padding-right: 1.25rem; position: relative; color: var(--text-secondary);
+        }
+        .term-item ul li::before {
+            content: ""; position: absolute; right: 0; top: 0.6rem;
+            width: 6px; height: 6px; background: var(--accent-purple); border-radius: 50%;
+        }
+
+        /* --- Testimonials --- */
+        .testimonial-card { padding: 2rem; position: relative; height: 100%; display: flex; flex-direction: column; }
+        .testimonial-text {
+            font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary);
+            margin-bottom: 1.5rem; font-style: italic; flex-grow: 1;
+        }
+        .testimonial-author { display: flex; align-items: center; gap: 1rem; margin-top: auto; }
+        .testimonial-avatar {
+            width: 48px; height: 48px; border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple));
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; color: #fff; font-size: 1.2rem;
+        }
+        .testimonial-info h5 { font-weight: 800; color: var(--text-primary); font-size: 1.05rem; }
+        .testimonial-info span { font-size: 0.9rem; color: var(--text-secondary); }
+
+        /* --- Design Styles --- */
+        .styles-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.25rem; max-width: var(--container); margin: 0 auto;
+        }
+        .style-item {
+            padding: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;
+        }
+        .style-icon {
+            width: 36px; height: 36px; min-width: 36px; border-radius: 10px;
+            background: rgba(217, 70, 239, 0.1); color: var(--accent-purple);
+            display: flex; align-items: center; justify-content: center; margin-top: 2px;
+        }
+        .style-info h4 { font-weight: 800; font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.3rem; }
+        .style-info p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; }
+
+        /* --- Footer --- */
+        .site-footer {
+            position: relative; overflow: hidden;
+            background: linear-gradient(180deg, #fdf2f8 0%, #fce7f3 100%);
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-secondary);
+        }
+        .footer-grid-bg {
+            position: absolute; inset: 0;
+            background-image: 
+                linear-gradient(rgba(236, 72, 153, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(236, 72, 153, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+            pointer-events: none;
+            opacity: 0.6;
+        }
+        .footer-glow, .footer-orb { display: none; }
+        
+        .footer-inner {
+            position: relative; z-index: 1;
+            max-width: var(--container); margin: 0 auto; padding: 3rem 2rem 2rem;
+            display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.5rem;
+        }
+        .footer-brand {
+            font-size: 2.5rem; font-weight: 900;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 0.2rem; letter-spacing: -1px;
+        }
+        .footer-desc {
+            max-width: 600px; font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary);
+        }
+        .footer-divider {
+            width: 100%; height: 1px;
+            background: linear-gradient(90deg, transparent, var(--glass-border), transparent);
+            margin: 0.5rem 0;
+        }
+        .footer-bottom {
+            position: relative; z-index: 1;
+            width: 100%; max-width: var(--container); margin: 0 auto; padding: 1rem 2rem 1.5rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+            font-weight: 600; font-size: 0.9rem; color: var(--text-secondary);
+        }
+        .back-top {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            color: #fff; background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            border: none; padding: 0.6rem 1.2rem;
+            text-decoration: none; font-weight: 700; border-radius: 12px; transition: all 0.3s;
+            box-shadow: 0 4px 15px -3px rgba(236, 72, 153, 0.3);
+        }
+        .back-top:hover { 
+            transform: translateY(-3px); box-shadow: 0 10px 20px -5px rgba(236, 72, 153, 0.4);
+        }
+
+        @keyframes softFloat { 
+            0%, 100% { transform: translateY(0) rotateY(-5deg) rotateX(5deg) translateZ(0); } 
+            50% { transform: translateY(-15px) rotateY(-5deg) rotateX(5deg) translateZ(0); } 
+        }
+        
+        @keyframes softFloatSimple { 
+            0%, 100% { transform: translateY(0) translateZ(0); } 
+            50% { transform: translateY(-8px) translateZ(0); } 
+        }
+        
+        .motion-reveal { 
+            opacity: 0; 
+            transform: translateY(30px); 
+            transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.9, 0.2, 1); 
+            will-change: transform, opacity;
+        }
+        .motion-reveal.is-visible { 
+            opacity: 1; 
+            transform: translateY(0); 
+        }
+
+        /* =========================================
+           RESPONSIVE & MOBILE OPTIMIZATION
+           ========================================= */
+        
+        @media (max-width: 1024px) {
+            .hero-inner { 
+                grid-template-columns: 1fr; 
+                gap: 1rem;
+                text-align: center; 
+            }
+            .hero-copy { order: 1; }
+            .hero-visual { 
+                order: 2;
+                min-height: 500px; 
+                transform: scale(0.9); 
+                transform-origin: top center; 
+                margin-top: 0; 
+            }
+            .hero-eyebrow { align-items: center; justify-content: center; margin: 0 auto 1.8rem; }
+            .hero-badges { justify-content: center; }
+            .hero-ctas { justify-content: center; }
+            .capabilities-intro { text-align: center; }
+            #testimonials .carousel-desktop-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 768px) {
+            #hero { padding: 4rem 1.25rem 3rem; }
+            .section { padding: 3.5rem 1.25rem; }
+            .section-title { font-size: 1.8rem; margin-bottom: 2.5rem; }
+
+            .plan-card { padding: 1.25rem 1rem; }
+            .plan-name { font-size: 1.05rem; }
+            .plan-features li { font-size: 0.85rem; line-height: 1.5; margin-bottom: 0.4rem; padding-right: 1.2rem; }
+            .plan-features li strong { font-size: 0.8rem; padding: 0.05rem 0.3rem; }
+            .plan-revisions { padding: 0.75rem 1rem; margin: 0 -1rem -1.25rem -1rem; }
+            .plan-revisions-chip { font-size: 0.7rem; padding: 0.2rem 0.4rem; }
+            
+            .phone-mockup { width: 240px; height: 480px; }
+        }
+
+        @media (max-width: 640px) {
+            #hero { padding: 3rem 1rem 2.5rem; }
+            .hero-brand { font-size: 3.2rem; margin-bottom: 0.3rem; }
+            .hero-name { font-size: 1.3rem; margin-bottom: 1rem; }
+            
+            .hero-eyebrow { 
+                width: 100%; 
+                justify-content: center; 
+                padding: 0.7rem 1rem; 
+                font-size: 0.9rem; 
+            }
+            
+            .hero-badges { 
+                display: flex;
+                flex-wrap: nowrap;
+                gap: 0.25rem;
+                justify-content: center;
+                width: 100%;
+                padding: 0 0.2rem;
+            }
+            .hero-badges span { 
+                font-size: 0.68rem; 
+                padding: 0.3rem 0.1rem; 
+                white-space: nowrap; 
+                flex: 1; 
+                text-align: center; 
+                line-height: 1.2;
+            }
+            
+            .hero-ctas { flex-direction: column; gap: 0.75rem; width: 100%; }
+            .btn { width: 100%; justify-content: center; padding: 0.85rem 1.2rem; font-size: 1rem; }
+            
+            .hero-visual { 
+                min-height: 450px; 
+                transform: scale(0.8); 
+                transform-origin: top center; 
+                margin-top: 0;
+                margin-bottom: 1rem;
+            }
+
+            .phone-mockup { width: 220px; height: 440px; }
+
+            .section { padding: 3rem 1rem; }
+            .section-title { font-size: 1.6rem; margin-bottom: 2rem; }
+            .section-title::after { width: 50px; }
+
+            .capabilities-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 0.75rem; 
+            }
+            .cap-item { 
+                padding: 0.8rem 0.5rem; 
+                font-size: 0.85rem; 
+                flex-direction: column; 
+                text-align: center; 
+                gap: 0.4rem; 
+            }
+            .cap-icon { width: 28px; height: 28px; min-width: 28px; }
+
+            #design-terms .terms-grid,
+            #seo-terms .terms-grid { grid-template-columns: 1fr; gap: 1rem; }
+            .term-item { padding: 1.25rem 1rem; }
+            .term-item h4 { font-size: 1.05rem; padding: 0.2rem 0.6rem; }
+            .term-item ul li { font-size: 0.9rem; }
+
+            .styles-grid { grid-template-columns: 1fr; gap: 1rem; }
+            .style-item { padding: 1.25rem 1rem; }
+            .style-info h4 { font-size: 1rem; }
+            .style-info p { font-size: 0.9rem; }
+
+            .projects-grid { grid-template-columns: 1fr; }
+            .project-link { padding: 1rem 1.25rem; font-size: 0.95rem; }
+
+            .glass-card {
+                box-shadow: 0 2px 8px rgba(236, 72, 153, 0.08);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+            .motion-reveal { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    
+    <div id="root"></div>
+
+    <script type="text/babel" data-presets="react">
+        const { useState, useRef, useCallback, useEffect } = React;
+
+        function TelegramPopup({ isOpen, onClose }) {
+            if (!isOpen) return null;
+            return (
+                <div className="popup-overlay" onClick={onClose}>
+                    <div className="popup-content" onClick={(e) => e.stopPropagation()}>
+                        <button className="popup-close" onClick={onClose} aria-label="بستن پاپ‌آپ">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M18 6L6 18M6 6l12 12" />
+                            </svg>
+                        </button>
+                        <div className="popup-icon">💌</div>
+                        <h3 className="popup-title">شروع همکاری</h3>
+                        <p className="popup-text">
+                            برای ارتباط و شروع پروژه، <strong>حتماً</strong> از طریق <strong>تلگرام</strong> اقدام کنید.
+                        </p>
+                        <a href="https://t.me/Helia_Fakherii" target="_blank" rel="noopener noreferrer" className="btn popup-btn">
+                            رفتن به تلگرام
+                            <svg className="ico" fill="currentColor" viewBox="0 0 24 24" style={{marginLeft: '8px'}}>
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            );
+        }
+
+        function Carousel({ children, breakpoint = 1024, showArrows = true }) {
+            const items = React.Children.toArray(children);
+            const total = items.length;
+            const [curr, setCurr] = useState(0);
+            const [isMobile, setIsMobile] = useState(false);
+            const isDragging = useRef(false);
+            const startX = useRef(0);
+            const currentDragX = useRef(0);
+            const [dragOffset, setDragOffset] = useState(0);
+
+            useEffect(() => {
+                const checkMobile = () => setIsMobile(window.innerWidth <= breakpoint);
+                checkMobile();
+                window.addEventListener('resize', checkMobile);
+                return () => window.removeEventListener('resize', checkMobile);
+            }, [breakpoint]);
+
+            const nextSlide = useCallback(() => { setCurr(p => (p + 1) % total); setDragOffset(0); }, [total]);
+            const prevSlide = useCallback(() => { setCurr(p => (p - 1 + total) % total); setDragOffset(0); }, [total]);
+            const goTo = useCallback(i => { setCurr(i); setDragOffset(0); }, []);
+
+            const handleTouchStart = e => { isDragging.current = true; startX.current = e.touches[0].clientX; currentDragX.current = e.touches[0].clientX; };
+            const handleTouchMove = e => { if (!isDragging.current) return; currentDragX.current = e.touches[0].clientX; setDragOffset(currentDragX.current - startX.current); };
+            const handleTouchEnd = () => {
+                if (!isDragging.current) return; isDragging.current = false;
+                const d = currentDragX.current - startX.current;
+                if (d > 40) nextSlide(); else if (d < -40) prevSlide(); else setDragOffset(0);
+            };
+            const handleMouseDown = e => { isDragging.current = true; startX.current = e.clientX; currentDragX.current = e.clientX; };
+            const handleMouseMove = e => { if (!isDragging.current) return; currentDragX.current = e.clientX; setDragOffset(currentDragX.current - startX.current); };
+            const handleMouseUpOrLeave = () => {
+                if (!isDragging.current) return; isDragging.current = false;
+                const d = currentDragX.current - startX.current;
+                if (d > 40) nextSlide(); else if (d < -40) prevSlide(); else setDragOffset(0);
+            };
+
+            if (!isMobile) return <div className="carousel-desktop-grid">{children}</div>;
+
+            const translateX = `calc(${curr * 100}% + ${dragOffset}px)`;
+            return (
+                <div className="carousel-mobile-stage" role="region" aria-roledescription="carousel" aria-label="اسلایدر">
+                    <div className="carousel-track-container" 
+                         onTouchStart={handleTouchStart} onTouchMove={handleTouchMove} onTouchEnd={handleTouchEnd} 
+                         onMouseDown={handleMouseDown} onMouseMove={handleMouseMove} onMouseUp={handleMouseUpOrLeave} onMouseLeave={handleMouseUpOrLeave}>
+                        <div className="carousel-track" style={{ transform: `translate3d(${translateX}, 0, 0)`, transition: isDragging.current ? 'none' : 'transform 0.38s cubic-bezier(0.25, 1, 0.5, 1)' }}>
+                            {items.map((child, i) => (
+                                <div className="carousel-slide" key={i} role="group" aria-roledescription="slide" aria-label={`${i + 1} از ${total}`}>
+                                    {child}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                    {showArrows && (
+                        <div className="carousel-controls">
+                            <button type="button" className="carousel-btn" onClick={prevSlide} title="قبلی" aria-label="اسلاید قبلی">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                            <div className="carousel-counter" aria-live="polite">{curr + 1} / {total}</div>
+                            <button type="button" className="carousel-btn" onClick={nextSlide} title="بعدی" aria-label="اسلاید بعدی">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                            </button>
+                        </div>
+                    )}
+                    <div className="carousel-dots" role="tablist">
+                        {Array.from({ length: total }).map((_, i) => (
+                            <button key={i} type="button" className={`carousel-dot ${i === curr ? 'active' : ''}`} 
+                                    onClick={() => goTo(i)} role="tab" aria-selected={i === curr} aria-label={`رفتن به اسلاید ${i + 1}`} />
+                        ))}
+                    </div>
+                </div>
+            );
+        }
+
+        function PlanChipList({ title, items }) {
+            return (
+                <div className="plan-revisions">
+                    <div className="plan-revisions-title">{title}</div>
+                    <div className="plan-revisions-list">
+                        {items.map((text, i) => (<span key={i} className="plan-revisions-chip">{text}</span>))}
+                    </div>
+                </div>
+            );
+        }
+
+        const IconMoney = () => (<svg className="ico ico-sm" fill="none" stroke="currentColor" strokeWidth="2.4" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/></svg>);
+        const IconClock = () => (<svg className="ico ico-sm" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path strokeLinecap="round" d="M12 7v5l3 3"/></svg>);
+        const IconCal = () => (<svg className="ico ico-sm" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>);
+        const IconExt = () => (<svg className="ico" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>);
+        const IconCheck = () => (<svg className="ico" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7"/></svg>);
+
+        function App() {
+            const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+            useEffect(() => {
+                const timer = setTimeout(() => setIsPopupOpen(true), 8500);
+                return () => clearTimeout(timer);
+            }, []);
+
+            useEffect(() => {
+                const targets = document.querySelectorAll('.section, .plan-card, .term-item, .cap-item, .style-item, .project-link, .testimonial-card');
+                if (!('IntersectionObserver' in window)) {
+                    targets.forEach(el => el.classList.add('is-visible'));
+                    return;
+                }
+                const observer = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+                targets.forEach((el, index) => {
+                    el.classList.add('motion-reveal');
+                    el.style.transitionDelay = Math.min((index % 5) * 100, 400) + 'ms';
+                    observer.observe(el);
+                });
+                return () => observer.disconnect();
+            }, []);
+
+            const capabilities = [
+                "توسعه وب‌سایت سفارشی", "اپلیکیشن و PWA", "ایجنت هوشمند", "ربات تلگرامی",
+                "اتوماسیون فرایندها", "اتصال API و وب‌هوک", "پنل مدیریت اختصاصی", "داشبورد داده و گزارش"
+            ];
+
+            const designStyles = [
+                { title: "Glassmorphism", desc: "شیشه‌ای، Blur، شفافیت و عمق بصری" },
+                { title: "Neumorphism / Soft UI", desc: "برجستگی و فرورفتگی نرم و مینیمال" },
+                { title: "Brutalism", desc: "خشن، خام، تایپوگرافی بزرگ و متفاوت" },
+                { title: "Neobrutalism", desc: "نسخه مدرن‌تر، رنگی‌تر و جذاب‌تر Brutalism" },
+                { title: "Claymorphism", desc: "المان‌های نرم، دوست‌داشتنی و سه‌بعدی شبیه خمیر" },
+                { title: "Bento UI / Bento Grid", desc: "کارت‌بندی شبکه‌ای، ماژولار و بسیار ترند" },
+                { title: "Aurora UI", desc: "گرادیان‌های نورانی، رنگ‌های پخش‌شده و رویایی" },
+                { title: "Minimalism", desc: "ساده، خلوت و با تمرکز کامل روی محتوا و کاربر" },
+                { title: "Dark Mode / Dark UI", desc: "رابط کاربری تاریک، حرفه‌ای و خسته‌نشدنی" },
+                { title: "Cyberpunk / Futuristic", desc: "نئونی، تکنولوژیک، آینده‌نگر و پرانرژی" },
+                { title: "Retro / Vintage UI", desc: "الهام‌گرفته از دهه‌های گذشته، نوستالژیک و با شخصیت" },
+                { title: "3D / Immersive UI", desc: "استفاده از المان‌های سه‌بعدی و تعاملی برای غوطه‌وری کاربر" }
+            ];
+
+            const testimonials = [
+                { name: "علی محمدی", role: "مدیرعامل استارتاپ زرپی", text: "همکاری با هلیا تجربه‌ای فوق‌العاده بود. تسلط ایشان بر سئو و فرانت‌اند باعث شد سرعت سایت ما ۳ برابر شود و ورودی گوگل در ۳ ماه اول، ۱۵۰٪ رشد کند." },
+                { name: "سارا کریمی", role: "مدیر مارکتینگ جانبی اینجاست", text: "دقت به جزئیات در طراحی UI/UX و تحویل به‌موقع پروژه، از نقاط قوت اصلی Helia Studio است. پشتیبانی بعد از تحویل هم بسیار حرفه‌ای و پاسخگو بود." },
+                { name: "دکتر یدکی", role: "مدیر آکادمی آموزشی", text: "سیستم اختصاصی که برای آکادمی طراحی شد، دقیقاً همان چیزی بود که نیاز داشتیم. بدون باگ، سریع و با رعایت کامل اصول سئو. کاملاً توصیه می‌کنم." },
+                { name: "امیر حسینی", role: "مدیر فروشگاه پوشاک", text: "طراحی فروشگاهی که برای ما اجرا شد، نرخ تبدیل (Conversion Rate) ما را به شکل چشمگیری افزایش داد. تجربه کاربری (UX) واقعاً در سطح جهانی است." },
+                { name: "مریم رضایی", role: "بنیان‌گذار استارتاپ فین‌تک", text: "داشبورد مدیریتی پیچیده‌ای که نیاز داشتیم، با بهترین پرفورمنس و کدنویسی تمیز پیاده‌سازی شد. تسلط بر React و بهینه‌سازی بی‌نظیر بود." },
+                { name: "شرکت خدماتی نوین", role: "مدیر عامل", text: "پس از اجرای پلن سئوی حرفه‌ای، کلمات کلیدی اصلی ما در صفحه اول گوگل تثبیت شدند. گزارش‌دهی شفاف و ماهانه، حس اطمینان زیادی به ما داد." },
+                { name: "حسین نوری", role: "برند شخصی و مشاور", text: "سایت مینیمال و شیکی که برای برند شخصی‌ام طراحی شد، دقیقاً همان تصویری را منتقل می‌کند که می‌خواستم. ساده، سریع و بسیار حرفه‌ای." },
+                { name: "گروه املاک برتر", role: "مدیر فنی", text: "سیستم مدیریت املاک اختصاصی با قابلیت جستجوی پیشرفته و پنل کاربری قوی، دقیقاً طبق زمان‌بندی و بودجه تعیین‌شده تحویل داده شد." },
+                { name: "مجموعه آموزشی رشد", role: "مدیر محصول", text: "پلتفرم آزمون آنلاین و مدیریت دانشجویان که توسعه داده شد، پایداری بسیار بالایی دارد و حتی در ترافیک بالا بدون هیچ کندی‌ای کار می‌کند." }
+            ];
+
+            const designPlans = [
+                <article className="plan-card glass-card" key="p1">
+                    <div className="plan-head-row"><div className="plan-num">۰۱</div><h3 className="plan-name">پلن 1 — پایه (Essential Web)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>13,000,000 تومان</div>
+                        <div className="plan-time-box"><IconClock/>6 تا 9 روز کاری</div>
+                    </div>
+                    <div className="plan-suitable">مناسب برای شروع سریع و اقتصادی</div>
+                    <ul className="plan-features">
+                        <li>طراحی سایت با قالب آماده</li>
+                        <li>شخصی‌سازی کامل قالب بر اساس هویت و نیاز کسب‌وکار</li>
+                        <li>طراحی صفحه اصلی + 4 صفحه داخلی</li>
+                        <li>راه‌اندازی کامل CMS وردپرس</li>
+                        <li>ورود و دسته‌بندی تا 10 محصول یا خدمت</li>
+                        <li>رعایت اصول On-Page SEO (ساختار H1-H3، متا تگ‌ها و URL استاندارد)</li>
+                        <li>ایجاد و پیکربندی Sitemap و Robots.txt</li>
+                        <li>بهینه‌سازی سرعت و عملکرد پایه سایت</li>
+                        <li>طراحی کامل ریسپانسیو (موبایل، تبلت و دسکتاپ)</li>
+                        <li>راه‌اندازی ابزارهای ضروری سایت (امنیت، کش و سئو)</li>
+                        <li>ثبت سایت در موتورهای جستجو و سرویس‌های AI</li>
+                        <li>اتصال درگاه پرداخت</li>
+                        <li>طراحی و آماده‌سازی تصاویر، بنرها و اسلایدرهای موردنیاز در سطح پایه</li>
+                        <li>نصب و راه‌اندازی افزونه‌های پریمیوم بدون هزینه اضافی</li>
+                    </ul>
+                    <PlanChipList title="اصلاحات" items={["۲ نوبت اصلاح رایگان"]} />
+                </article>,
+                <article className="plan-card glass-card plan-card--highlighted" key="p2">
+                    <div className="plan-head-row"><div className="plan-num">۰۲</div><h3 className="plan-name">پلن 2 — استاندارد (Business Web)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>18,000,000 تومان</div>
+                        <div className="plan-time-box"><IconClock/>8 تا 12 روز کاری</div>
+                    </div>
+                    <div className="plan-suitable">مناسب کسب‌وکارهای در حال رشد</div>
+                    <ul className="plan-features">
+                        <li>شامل تمام امکانات پلن پایه</li>
+                        <li>افزایش صفحات تا 8 صفحه داخلی</li>
+                        <li>ورود و دسته‌بندی تا 20 محصول یا خدمت</li>
+                        <li>اتصال Google Search Console و Google Analytics</li>
+                        <li>بهینه‌سازی امنیت سایت</li>
+                        <li>ارتقای ساختار UI/UX صفحات کلیدی</li>
+                        <li>پیاده‌سازی پنل کاربری کاربران (در صورت نیاز پروژه)</li>
+                        <li>بهینه‌سازی حرفه‌ای‌تر ساختار سئو داخلی</li>
+                        <li>طراحی ساختار وبلاگ و بخش مقالات</li>
+                        <li>اتصال درگاه پرداخت، ترب و ایمالز (در صورت نیاز)</li>
+                        <li>بهینه‌سازی مسیر تبدیل کاربران (Conversion Optimization)</li>
+                    </ul>
+                    <PlanChipList title="اصلاحات" items={["۳ نوبت اصلاح رایگان"]} />
+                </article>,
+                <article className="plan-card glass-card" key="p3">
+                    <div className="plan-head-row"><div className="plan-num">۰۳</div><h3 className="plan-name">پلن 3 — حرفه‌ای (Advanced UI + SEO)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>24,000,000 تومان</div>
+                        <div className="plan-time-box"><IconClock/>10 تا 16 روز کاری</div>
+                    </div>
+                    <div className="plan-suitable">مناسب برندهایی که ظاهر حرفه‌ای و رشد سئو برایشان اهمیت دارد</div>
+                    <ul className="plan-features">
+                        <li>شامل تمام امکانات پلن استاندارد</li>
+                        <li>طراحی اختصاصی با Elementor بدون وابستگی به قالب آماده</li>
+                        <li>طراحی UI اختصاصی صفحات اصلی و لندینگ‌ها</li>
+                        <li>طراحی هدر و فوتر اختصاصی</li>
+                        <li>ورود و دسته‌بندی تا 30 محصول یا خدمت</li>
+                        <li>تحقیق و تحلیل کلمات کلیدی هدف</li>
+                        <li>طراحی ساختار صفحات بر اساس جستجوی کاربران و اصول سئو</li>
+                        <li>اتصال و پیکربندی پنل پیامکی (در صورت نیاز)</li>
+                        <li>طراحی لندینگ‌پیج‌های فروش محور</li>
+                        <li>پیاده‌سازی Schema Markup پایه</li>
+                        <li>بهینه‌سازی Core Web Vitals و سرعت سایت</li>
+                    </ul>
+                    <PlanChipList title="اصلاحات" items={["۳ نوبت اصلاح رایگان"]} />
+                </article>,
+                <article className="plan-card glass-card" key="p4">
+                    <div className="plan-head-row"><div className="plan-num">۰۴</div><h3 className="plan-name">پلن 4 — اختصاصی (Startup / Custom)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>20 تا 40 میلیون تومان</div>
+                        <div className="plan-time-box"><IconClock/>زمان متناسب با پروژه</div>
+                    </div>
+                    <div className="plan-suitable">مناسب استارتاپ‌ها و پروژه‌های اختصاصی</div>
+                    <ul className="plan-features">
+                        <li>طراحی UI/UX اختصاصی و ارائه Wireframe</li>
+                        <li>توسعه سیستم اختصاصی بدون وابستگی به وردپرس</li>
+                        <li>طراحی و پیاده‌سازی CMS و دیتابیس اختصاصی</li>
+                        <li>توسعه وب اپلیکیشن PWA</li>
+                        <li>معماری اختصاصی سیستم متناسب با نیاز پروژه</li>
+                        <li>طراحی و توسعه API اختصاصی برای ارتباط با سرویس‌های دیگر</li>
+                        <li>امکان اتصال چت‌بات هوش مصنوعی</li>
+                        <li>طراحی پنل مدیریت اختصاصی</li>
+                        <li>قابلیت توسعه و افزودن ماژول‌های جدید در آینده</li>
+                        <li>مستندسازی بخش‌های اصلی پروژه</li>
+                        <li>توسعه با کدنویسی بهینه، سبک و High Performance</li>
+                    </ul>
+                    <PlanChipList title="اصلاحات" items={["توافقی بر اساس فازهای پروژه"]} />
+                </article>,
+            ];
+
+            const seoPlans = [
+                <article className="plan-card glass-card" key="s1">
+                    <div className="plan-head-row"><div className="plan-num">S1</div><h3 className="plan-name">پلن 1 — سئو و پشتیبانی (Growth Care)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>17,000,000 تومان / ماه</div>
+                        <div className="plan-time-box"><IconCal/>حداقل همکاری: 3 ماه</div>
+                    </div>
+                    <div className="plan-suitable">مناسب برای کسب‌وکارهایی که می‌خواهند به‌صورت مستمر رشد ارگانیک داشته باشند</div>
+                    <ul className="plan-features">
+                        <li>بررسی و تحلیل کوئری‌های ورودی از Google Search Console</li>
+                        <li>اصلاح و بهینه‌سازی ساختار صفحات برای سئو فرندلی‌تر شدن</li>
+                        <li>بهینه‌سازی تگ‌های عنوان، توضیحات متا و ساختار هدینگ‌ها</li>
+                        <li>مانیتورینگ مداوم Search Console و Google Analytics</li>
+                        <li>تولید، نگارش و انتشار 14 محتوای بلاگ سئو محور در ماه</li>
+                        <li>تحقیق کلمات کلیدی مرتبط با حوزه فعالیت کسب‌وکار</li>
+                        <li>لینک‌سازی داخلی میان صفحات و مقالات سایت</li>
+                        <li>بررسی و بهبود Core Web Vitals</li>
+                        <li>رفع مشکلات فنی و ساختاری مؤثر بر سئو و باگ‌های احتمالی</li>
+                        <li>تهیه نسخه پشتیبان (Backup) دوره‌ای</li>
+                        <li>ارائه گزارش کامل عملکرد در پایان هر ماه</li>
+                    </ul>
+                    <PlanChipList title="پشتیبانی" items={["رفع کامل خطاها و مشکلات فنی", "رسیدگی به مشکلات غیرقابل پیش‌بینی", "پشتیبانی مستمر در طول قرارداد"]} />
+                </article>,
+                <article className="plan-card glass-card plan-card--highlighted" key="s2">
+                    <div className="plan-head-row"><div className="plan-num">S2</div><h3 className="plan-name">پلن 2 — سئو و رشد حرفه‌ای (Advanced)</h3></div>
+                    <div className="plan-meta">
+                        <div className="plan-price-box"><IconMoney/>25,000,000 تومان / ماه</div>
+                        <div className="plan-time-box"><IconCal/>حداقل همکاری: 3 ماه</div>
+                    </div>
+                    <div className="plan-suitable">مناسب کسب‌وکارهایی که به دنبال رشد سریع‌تر در نتایج گوگل و توسعه اعتبار دامنه هستند</div>
+                    <ul className="plan-features">
+                        <li>شامل تمام امکانات پلن Growth Care</li>
+                        <li>تولید، نگارش و انتشار 20 محتوای بلاگ سئو محور در ماه</li>
+                        <li>تحلیل تخصصی رقبا و فرصت‌های رشد</li>
+                        <li>بررسی و تحلیل پیشرفته سئو با ابزارهایی مانند Semrush و میزفا تولز</li>
+                        <li>تحلیل کلمات کلیدی رقبا و شناسایی فرصت‌های جدید</li>
+                        <li>تدوین استراتژی محتوایی هدفمند</li>
+                        <li>اجرای کمپین‌های رپورتاژ آگهی و تدوین محتوای آن</li>
+                        <li>برنامه‌ریزی و اجرای لینک‌سازی خارجی</li>
+                        <li>تحلیل و مدیریت پروفایل بک‌لینک سایت</li>
+                        <li>بهبود ساختار Topic Cluster و لینک‌سازی داخلی پیشرفته</li>
+                        <li>بررسی فرصت‌های Featured Snippet و نتایج AI Search</li>
+                    </ul>
+                    <PlanChipList title="گزارش‌دهی" items={["گزارش کامل ماهانه", "رشد ورودی‌های ارگانیک", "وضعیت رتبه کلمات کلیدی", "لینک‌سازی و رپورتاژهای اجراشده"]} />
+                </article>,
+            ];
+
+            const seoTerms = [
+                { title: "مدت قرارداد", items: ["حداقل مدت همکاری 3 ماه می‌باشد", "نتایج سئو معمولاً به‌صورت تدریجی و در بازه زمانی چندماهه قابل مشاهده خواهند بود"] },
+                { title: "تولید محتوا", items: ["تمامی مقالات شامل تحقیق کلمات کلیدی، نگارش، بارگذاری، لینک‌سازی داخلی و بهینه‌سازی سئو می‌باشند"] },
+                { title: "رپورتاژ و بک‌لینک", items: ["هزینه انتشار رپورتاژ آگهی و خرید بک‌لینک بر عهده کارفرما می‌باشد", "انتخاب رسانه‌ها و اجرای فرآیند انتشار توسط مجری انجام خواهد شد"] },
+                { title: "شرایط پرداخت", items: ["پرداخت به‌صورت ماهانه انجام می‌شود", "شروع هر ماه کاری منوط به تسویه ماه جاری می‌باشد"] }
+            ];
+
+            const projects = [
+                { url: 'https://zarpay24.com/', name: 'زرپی ۲۴ - Zarpay24' },
+                { url: 'https://janebinjast.com/', name: 'جانبی اینجاست' },
+                { url: 'https://ravanclass.com/', name: 'روان کلاس' },
+                { url: 'https://vahdatoptic.com/', name: 'وحدت اپتیک' },
+                { url: 'https://vakilmi.ir/', name: 'وکیلمی' },
+                { url: 'https://hamramkala.com/', name: 'همراه کالا' },
+                { url: 'https://qarzkadeh.ir/', name: 'قرض کده' },
+                { url: 'https://dashboard-preview.mhmdrza-chngizi.workers.dev/', name: 'پیش‌نمایش داشبورد' },
+                { url: 'https://dryadaki.com/academy/', name: 'آکادمی دکتر یدکی' },
+                { url: 'https://www.eliwelliran.com/', name: 'Eliwell Iran' },
+                { url: 'https://vakilshoa.com/', name: 'وکیل شعا' },
+            ];
+
+            return (
+                <>
+                    <TelegramPopup isOpen={isPopupOpen} onClose={() => setIsPopupOpen(false)} />
+                    
+                    <section id="hero">
+                        <div className="hero-inner">
+                            <div className="hero-copy">
+                                <h1 className="hero-brand">Helia Studio</h1>
+                                <h2 className="hero-name">هلیا فاخری</h2>
+                                
+                                <div className="hero-eyebrow">
+                                    <span className="live-dot"></span>
+                                    <div style={{display:'flex', flexDirection:'column', alignItems:'flex-start', gap:'2px'}}>
+                                        <span>پروژه‌ی جدیدی در ذهنته؟</span>
+                                        <span style={{fontSize:'0.85rem', opacity:0.8}}>آماده‌ی همکاری و شروع پروژه در سال ۱۴۰۵</span>
+                                    </div>
+                                </div>
+
+                                <div className="hero-badges">
+                                    <span>طراحی سایت</span>
+                                    <span>متخصص سئو</span>
+                                    <span>برنامه‌نویس فرانت</span>
+                                    <span>وب اپلیکیشن</span>
+                                </div>
+                                <div className="hero-ctas">
+                                    <a href="#design-plans" className="btn btn-primary">مشاهده پلن‌های طراحی<svg className="ico" fill="none" stroke="currentColor" strokeWidth="2.6" viewBox="0 0 24 24" style={{marginRight:'8px'}}><path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7"/></svg></a>
+                                    <a href="#seo-plans" className="btn btn-ghost">پلن‌های سئو<svg className="ico ico-sm" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24" style={{marginRight:'8px'}}><path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg></a>
+                                </div>
+                            </div>
+                            <div className="hero-visual" aria-hidden="true">
+                                <div className="hero-visual-bg"></div>
+                                
+                                {/* Floating Elements */}
+                                <div className="floating-element float-heart el-1">
+                                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                        <path d="M30 52L26.5 48.8C15.6 39 8 32 8 23.5C8 16.6 13.4 11 20.5 11C24.5 11 28.3 12.9 30 15.9C31.7 12.9 35.5 11 39.5 11C46.6 11 52 16.6 52 23.5C52 32 44.4 39 33.5 48.8L30 52Z" fill="url(#heart-grad)" opacity="0.8"/>
+                                        <defs>
+                                            <linearGradient id="heart-grad" x1="8" y1="11" x2="52" y2="52">
+                                                <stop offset="0%" stopColor="#ec4899"/>
+                                                <stop offset="100%" stopColor="#f9a8d4"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                <div className="floating-element float-star el-2">
+                                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                                        <path d="M25 2L32.3 17.7L49.5 20.2L37.1 32.2L40 49.3L25 41.3L10 49.3L12.9 32.2L0.5 20.2L17.7 17.7L25 2Z" fill="url(#star-grad)" opacity="0.7"/>
+                                        <defs>
+                                            <linearGradient id="star-grad" x1="0" y1="2" x2="50" y2="50">
+                                                <stop offset="0%" stopColor="#fbbf24"/>
+                                                <stop offset="100%" stopColor="#f59e0b"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                <div className="floating-element float-circle el-3">
+                                    <svg width="45" height="45" viewBox="0 0 45 45" fill="none">
+                                        <circle cx="22.5" cy="22.5" r="20" fill="url(#circle-grad)" opacity="0.6"/>
+                                        <defs>
+                                            <linearGradient id="circle-grad" x1="2.5" y1="2.5" x2="42.5" y2="42.5">
+                                                <stop offset="0%" stopColor="#d946ef"/>
+                                                <stop offset="100%" stopColor="#a855f7"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                <div className="floating-element float-blob el-4">
+                                    <svg width="55" height="55" viewBox="0 0 55 55" fill="none">
+                                        <path d="M45 27.5C45 37.165 37.165 45 27.5 45C17.835 45 10 37.165 10 27.5C10 17.835 17.835 10 27.5 10C37.165 10 45 17.835 45 27.5Z" fill="url(#blob-grad)" opacity="0.7"/>
+                                        <defs>
+                                            <linearGradient id="blob-grad" x1="10" y1="10" x2="45" y2="45">
+                                                <stop offset="0%" stopColor="#f43f5e"/>
+                                                <stop offset="100%" stopColor="#fb7185"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                <div className="floating-element float-heart el-5">
+                                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                        <path d="M20 34.667L17.333 32.333C10 25.667 5 21.333 5 15.667C5 11 8.667 7.333 13.333 7.333C16 7.333 18.5 8.5 20 10.5C21.5 8.5 24 7.333 26.667 7.333C31.333 7.333 35 11 35 15.667C35 21.333 30 25.667 22.667 32.333L20 34.667Z" fill="url(#heart2-grad)" opacity="0.75"/>
+                                        <defs>
+                                            <linearGradient id="heart2-grad" x1="5" y1="7" x2="35" y2="35">
+                                                <stop offset="0%" stopColor="#ec4899"/>
+                                                <stop offset="100%" stopColor="#f9a8d4"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                <div className="floating-element float-star el-6">
+                                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                                        <path d="M25 2L32.3 17.7L49.5 20.2L37.1 32.2L40 49.3L25 41.3L10 49.3L12.9 32.2L0.5 20.2L17.7 17.7L25 2Z" fill="url(#star2-grad)" opacity="0.65"/>
+                                        <defs>
+                                            <linearGradient id="star2-grad" x1="0" y1="2" x2="50" y2="50">
+                                                <stop offset="0%" stopColor="#60a5fa"/>
+                                                <stop offset="100%" stopColor="#3b82f6"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+
+                                {/* Phone Mockup */}
+                                <div className="phone-mockup">
+                                    <div className="phone-notch"></div>
+                                    <div className="phone-screen">
+                                        <div className="phone-ui-content">
+                                            <div className="ui-header-bar">
+                                                <div className="ui-avatar"></div>
+                                                <div className="ui-icon-group">
+                                                    <div className="ui-icon"></div>
+                                                    <div className="ui-icon"></div>
+                                                </div>
+                                            </div>
+
+                                            <div className="ui-card">
+                                                <div className="ui-card-header">
+                                                    <div className="ui-card-icon"></div>
+                                                    <div className="ui-card-title"></div>
+                                                </div>
+                                                <div className="ui-card-body">
+                                                    <div className="ui-line long"></div>
+                                                    <div className="ui-line medium"></div>
+                                                    <div className="ui-line short"></div>
+                                                </div>
+                                                <div className="ui-button"></div>
+                                            </div>
+
+                                            <div className="ui-stats-grid">
+                                                <div className="ui-stat-box">
+                                                    <div className="ui-stat-value"></div>
+                                                    <div className="ui-stat-label"></div>
+                                                </div>
+                                                <div className="ui-stat-box">
+                                                    <div className="ui-stat-value"></div>
+                                                    <div className="ui-stat-label"></div>
+                                                </div>
+                                            </div>
+
+                                            <div className="ui-card" style={{padding: '12px'}}>
+                                                <div className="ui-line medium"></div>
+                                                <div className="ui-line short" style={{marginTop: '8px'}}></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="capabilities" className="section" style={{paddingTop: '2rem'}}>
+                        <div className="capabilities-intro">
+                            <h3>‌راهکارهای تخصصی قابل اجرا</h3>
+                            <p className="capabilities-intro-text">
+                                بیش از ۶ سال تجربه تخصصی، اجرای موفق بیش از ۱۰۰ پروژه و همکاری با بیش از ۵۰ کارفرما
+                            </p>
+                        </div>
+                        <div className="capabilities-grid">
+                            {capabilities.map((cap, i) => (
+                                <div key={i} className="cap-item glass-card">
+                                    <div className="cap-icon"><IconCheck /></div>
+                                    <span>{cap}</span>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <section id="design-plans" className="section">
+                        <h2 className="section-title">پلن‌های طراحی سایت</h2>
+                        <Carousel breakpoint={1024}>{designPlans}</Carousel>
+                    </section>
+
+                    <section id="real-projects" className="section">
+                        <h2 className="section-title">برخی از پروژه‌های اجرایی</h2>
+                        <div className="projects-grid">
+                            {projects.map(p => (
+                                <a key={p.url} href={p.url} target="_blank" rel="noreferrer" className="project-link glass-card">
+                                    <span className="project-name">{p.name}</span>
+                                    <IconExt />
+                                </a>
+                            ))}
+                            <div className="project-link glass-card" style={{justifyContent:'center', gap:'0.5rem', color:'var(--accent-pink)'}}>
+                                <span className="project-name">و بیش از ۴۵ سایت دیگر...</span>
+                                <span style={{fontSize:'1.2rem'}}>✨</span>
+                            </div>
+                        </div>
+                        <div className="projects-note">
+                            <strong>انگلیسی / فارسی / راست‌چین و چپ‌چین</strong>
+                            <span style={{display:'block', marginTop:'0.75rem', fontSize:'0.95rem', opacity:0.8}}>برای صحت‌سنجی، دسترسی به پنل مدیریت هر پروژه (در صورت درخواست کارفرما) ارائه می‌شود.</span>
+                        </div>
+                    </section>
+
+                    <section id="testimonials" className="section">
+                        <h2 className="section-title">نظرات مشتریان و همکاران</h2>
+                        <Carousel breakpoint={1024}>
+                            {testimonials.map((t, i) => (
+                                <div key={i} className="testimonial-card glass-card">
+                                    <p className="testimonial-text">{t.text}</p>
+                                    <div className="testimonial-author">
+                                        <div className="testimonial-avatar">{t.name.charAt(0)}</div>
+                                        <div className="testimonial-info">
+                                            <h5>{t.name}</h5>
+                                            <span>{t.role}</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            ))}
+                        </Carousel>
+                    </section>
+
+                    <section id="design-terms" className="section">
+                        <h2 className="section-title">شرایط عمومی همکاری</h2>
+                        <div className="terms-grid">
+                            <div className="term-item glass-card"><h4>هاست و دامنه</h4><ul><li>تهیه توسط کارفرما جهت مالکیت کامل پروژه</li><li>در صورت نیاز، امکان تهیه و مدیریت توسط توسعه‌دهنده وجود دارد</li></ul></div>
+                            <div className="term-item glass-card"><h4>سئو</h4><ul><li>رعایت کامل اصول On-Page SEO در تمامی پلن‌ها</li><li>بهینه‌سازی ساختار صفحات و کلمات کلیدی متناسب با سطح هر پلن</li><li>خدمات سئو پیشرفته به‌صورت جداگانه ارائه می‌شود</li></ul></div>
+                            <div className="term-item glass-card"><h4>طراحی و محتوا</h4><ul><li>طراحی اولیه تصاویر، بنرها و المان‌های بصری انجام می‌شود</li><li>در صورت عدم تأیید، امکان اصلاح بر اساس پیشنهادات کارفرما وجود دارد</li><li>طراحی نهایی بر اساس سلیقه، نیاز و نمونه‌های معرفی‌شده انجام می‌شود</li></ul></div>
+                            <div className="term-item glass-card"><h4>اصلاحات</h4><ul><li>اصلاحات شامل تغییرات طراحی، چیدمان و محتوای صفحات است</li><li>میزان اصلاحات بر اساس پلن انتخابی محدود می‌باشد</li></ul></div>
+                            <div className="term-item glass-card"><h4>مالکیت پروژه</h4><ul><li>پس از تسویه حساب نهایی، مالکیت کامل سایت، اطلاعات، فایل‌ها و دسترسی‌های پروژه به کارفرما تعلق خواهد داشت</li></ul></div>
+                            <div className="term-item glass-card"><h4>شرایط پرداخت</h4><ul><li>20٪ پیش‌پرداخت هنگام شروع پروژه</li><li>80٪ پس از تکمیل، تحویل نهایی و تأیید پروژه</li></ul></div>
+                        </div>
+                    </section>
+
+                    <section id="seo-plans" className="section">
+                        <h2 className="section-title">پلن‌های سئو و پشتیبانی</h2>
+                        <Carousel breakpoint={1024}>{seoPlans}</Carousel>
+                    </section>
+
+                    <section id="seo-terms" className="section">
+                        <h2 className="section-title">شرایط همکاری سئو</h2>
+                        <div className="terms-grid">
+                            {seoTerms.map((term, i) => (
+                                <div key={i} className="term-item glass-card">
+                                    <h4>{term.title}</h4>
+                                    <ul>{term.items.map((item, j) => <li key={j}>{item}</li>)}</ul>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <section id="style-models" className="section">
+                        <h2 className="section-title">اجرا با تنوع در سبک طراحی</h2>
+                        <p style={{textAlign:'center', color:'var(--text-secondary)', marginBottom:'3rem', maxWidth:'700px', margin:'0 auto 3rem auto', fontSize:'1.05rem'}}>
+                            شما به عنوان کارفرما می‌توانید پروژه خود را بر اساس یکی از سبک‌های مدرن و ترند زیر سفارش دهید تا دقیقاً منطبق با هویت برند شما باشد.
+                        </p>
+                        <div className="styles-grid">
+                            {designStyles.map((style, i) => (
+                                <div key={i} className="style-item glass-card">
+                                    <div className="style-icon"><IconCheck /></div>
+                                    <div className="style-info">
+                                        <h4>{style.title}</h4>
+                                        <p>{style.desc}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <footer className="site-footer">
+                        <div className="footer-grid-bg"></div>
+                        <div className="footer-inner">
+                            <div className="footer-brand">Helia Studio</div>
+                            <p className="footer-desc">
+                                ارائه دهنده خدمات تخصصی طراحی وب‌سایت، بهینه‌سازی موتورهای جستجو (SEO) و توسعه فرانت‌اند با جدیدترین تکنولوژی‌های روز دنیا.
+                            </p>
+                        </div>
+                        <div className="footer-divider"></div>
+                        <div className="footer-bottom">
+                            <p>© ۱۴۰۵ هلیا فاخری — Helia Studio</p>
+                            <a className="back-top" href="#hero">بازگشت به بالا<svg className="ico ico-sm" fill="none" stroke="currentColor" strokeWidth="2.6" viewBox="0 0 24 24" style={{marginRight:'8px'}}><path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7"/></svg></a>
+                        </div>
+                    </footer>
+                </>
+            );
+        }
+
+        ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    </script>
+</body>
+</html>
